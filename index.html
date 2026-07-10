@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- font cdn link  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+   <div class="form-validaion">
+    <div class="form-center">
+        <div class="form-content">
+            <h1>Contact Us</h1>
+            <form id="form-validation">
+                <div class="form-name">
+                    <!-- first name  -->
+
+                    <div class="first-name">
+                        <label for="first-name">First Name *</label>
+                        <input type="text" id="first-name" name="first-name" required>
+                    </div>
+
+                     <!-- last name  -->
+                    <div class="last-name">
+                        <label for="last-name">Last Name *</label>
+                        <input type="text" id="last-name" name="last-name" required>
+                    </div>
+                </div>
+
+               <!-- email address  -->
+                <div class="form-email">
+                    <label for="emailAddress"> Email Address *</label>
+                    <input type="email" id="emailAddress" required>
+                </div>
+
+                <!-- quert type  -->
+            <div class="query-type">
+                <label>Query Type *</label>
+
+                <div class="form-query">
+                    <div class="general-enquiry">
+                       <input type="radio" id="query" name="general-enq">
+                       <label for="query">General Enquiry</label><br>
+                    </div>
+
+                    <div class="general-enquiry">
+                       <input type="radio" id="support" name="general-enq">
+                       <label for="support">Support Request</label><br>  
+                    </div>
+                </div>
+            </div>
+
+            <!-- message  -->
+            <div class="message">
+                <label for="message">Message *</label>
+                <textarea name="message" id="message" required></textarea>
+            </div>
+
+
+            <!-- checkbox team  -->
+
+            <div class="team"> 
+                <input type="checkbox" id="team" required>
+                <label for="team"> I consent to being contacted by the team. *</label>
+            </div>
+
+
+            <!-- submit  -->
+            <input class="submit" id="submit" type="submit">
+
+            </form> 
+        </div>
+
+    </div>
+   </div>
+    
+   <script src="script.js"></script>    
+</body>
+</html>
